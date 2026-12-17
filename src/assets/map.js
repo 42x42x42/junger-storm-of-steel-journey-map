@@ -14,12 +14,12 @@ const topo = L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",{sub
 const esriTopo = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",{maxZoom:18,className:"topo-tiles",attribution:"Esri, HERE, Garmin, OpenStreetMap"});
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,className:"plain-tiles",
   attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
-const natgeo = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,className:"topo-tiles",attribution:"Esri, National Geographic"});
+const natgeo = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,maxNativeZoom:16,className:"topo-tiles",attribution:"Esri, National Geographic"});
 const paper = L.layerGroup([
   L.tileLayer("https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png",{subdomains:"abcd",maxZoom:19,className:"paper-tiles",attribution:"&copy; OpenStreetMap, &copy; CARTO"}),
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}",{maxZoom:13,className:"relief-tiles",attribution:"Esri"})
 ]);
-topo.addTo(map);
+natgeo.addTo(map);
 map.on("baselayerchange",ev=>map.getContainer().classList.toggle("bare",ev.layer===paper));
 const zoomCls=()=>map.getContainer().classList.toggle("z-hi",map.getZoom()>=9);
 map.on("zoomend",zoomCls);
@@ -52,7 +52,7 @@ const CL=T.countries;
  .forEach(([n,la,lo,sm])=>L.marker([la,lo],{interactive:false,keyboard:false,icon:L.divIcon({className:"",html:`<div class="country-label${sm?" sm":""}">${esc(n)}</div>`,iconSize:[0,0]})}).addTo(borders1914));
 borders1914.addTo(map);
 
-const layersCtl = L.control.layers({[T.layerTopo]:topo,[T.layerOsm]:osm,[T.layerEsri]:esriTopo,[T.layerNatGeo]:natgeo,[T.layerPaper]:paper},
+const layersCtl = L.control.layers({[T.layerNatGeo]:natgeo,[T.layerTopo]:topo,[T.layerOsm]:osm,[T.layerEsri]:esriTopo,[T.layerPaper]:paper},
   {[T.layerBorders]:borders1914},{position:"topleft",collapsed:true}).addTo(map);
 const tgl = layersCtl.getContainer().querySelector(".leaflet-control-layers-toggle");
 tgl.setAttribute("data-label",T.layerToggle+" ▾"); tgl.title=T.layerToggle;
