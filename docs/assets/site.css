@@ -34,6 +34,7 @@ a{color:var(--red)}
 #mapwrap{position:relative;overflow:hidden}
 #map{position:absolute;inset:0;background:var(--paper)}
 .leaflet-container{background:var(--paper);font-family:"Old Standard TT",serif}
+.plain-tiles{filter:none}
 .topo-tiles{filter:sepia(.38) saturate(.85) contrast(.97) brightness(.99)}
 .paper-tiles{filter:sepia(.85) saturate(.55) contrast(.92) brightness(1.02) hue-rotate(-8deg)}
 .relief-tiles{mix-blend-mode:multiply;filter:sepia(1) contrast(1.15) brightness(1.05);opacity:.55}
