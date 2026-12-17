@@ -107,20 +107,28 @@ document.getElementById("btn-all").onclick=()=>map.flyToBounds(allBounds,{durati
 const tl = document.getElementById("timeline"), tip = document.getElementById("tl-tip");
 const T0 = 1914*12+7, T1 = 1918*12+10;          // Aug 1914 … Nov 1918
 const pos = ([y,m])=>((y*12+m-1)-T0)/(T1-T0)*100;
-for(let y=1915;y<=1918;y++){ const p=pos([y,1]); tl.insertAdjacentHTML("beforeend",`<div class="tick" style="left:${p}%"></div><div class="year" style="left:${p}%">${y}</div>`); }
-tl.insertAdjacentHTML("beforeend",`<div class="year" style="left:1.5%">1914</div><div class="tick" style="left:${pos([1918,11])}%;background:#9b1c13"></div><div class="year" style="left:${pos([1918,11])-1}%;color:#9b1c13;font-size:11px">11.XI</div>`);
-let lastP=-99, up=false;
+/* Wide screens: items are placed along a horizontal time axis (left: --p).
+   Phones (CSS, max-width 700px): the same items flow in a vertical scrolling column, in DOM order,
+   so year labels are inserted right before the first event of each year. */
+for(let y=1915;y<=1918;y++) tl.insertAdjacentHTML("beforeend",`<div class="tick" style="--p:${pos([y,1])}%"></div>`);
+let lastP=-99, up=false, lastY=null;
 EVENTS.forEach(e=>{
   const p = pos(e.t); up = (p-lastP<2.6) ? !up : false; lastP=p;
+  if(e.t[0]!==lastY){ lastY=e.t[0]; tl.insertAdjacentHTML("beforeend",`<div class="year" style="--p:${lastY===1914?1.5:pos([lastY,1])}%">${lastY}</div>`); }
   const el = document.createElement("button");
-  el.className = "ev "+kindCls(e)+(up?" up":""); el.style.left=p+"%"; el.textContent=e.id; el.dataset.id=e.id;
+  el.className = "ev "+kindCls(e)+(up?" up":""); el.style.setProperty("--p",p+"%"); el.textContent=e.id; el.dataset.id=e.id;
   el.setAttribute("aria-label",`${e.id}. ${e.place}, ${e.date}`);
-  el.onmouseenter=()=>{ tip.textContent=`${e.id}. ${e.place} — ${e.date}`; tip.style.left=Math.min(Math.max(p,8),92)+"%"; tip.style.display="block"; highlight(e.id,true); markers[e.id].openTooltip(); };
+  el.onmouseenter=()=>{ if(vertical()) return; tip.textContent=`${e.id}. ${e.place} — ${e.date}`; tip.style.left=Math.min(Math.max(p,8),92)+"%"; tip.style.display="block"; highlight(e.id,true); markers[e.id].openTooltip(); };
   el.onmouseleave=()=>{ tip.style.display="none"; highlight(e.id,false); markers[e.id].closeTooltip(); };
   el.onclick=()=>{ map.flyTo([e.lat,e.lng],Math.max(map.getZoom(),9),{duration:.9}); setTimeout(()=>openModal(e.id),950); };
   tl.appendChild(el);
 });
-function highlight(id,on){ document.querySelectorAll(`.stamp[data-id="${id}"],#timeline .ev[data-id="${id}"]`).forEach(n=>n.classList.toggle("active",on)); }
+tl.insertAdjacentHTML("beforeend",`<div class="tick end" style="--p:${pos([1918,11])}%"></div><div class="year end" style="--p:${pos([1918,11])-1}%">11.XI</div>`);
+function vertical(){ return getComputedStyle(tl).flexDirection==="column"; }
+function highlight(id,on){
+  document.querySelectorAll(`.stamp[data-id="${id}"],#timeline .ev[data-id="${id}"]`).forEach(n=>n.classList.toggle("active",on));
+  if(on&&vertical()){ const b=tl.querySelector(`.ev[data-id="${id}"]`); if(b) tl.scrollTo({top:b.offsetTop-tl.clientHeight/2,behavior:"smooth"}); }
+}
 
 /* autoplay */
 let playing=false, playIdx=0, playTimer=null;
