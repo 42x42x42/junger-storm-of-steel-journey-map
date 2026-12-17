@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://42x42x42.github.io/junger-storm-of-steel-journey-map/sitemap.xml

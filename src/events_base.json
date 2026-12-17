@@ -1,0 +1,371 @@
+[
+ {
+  "id": 1,
+  "kind": "rear",
+  "t": [
+   1914,
+   8
+  ],
+  "lat": 52.3759,
+  "lng": 9.732,
+  "cats": [
+   "Hannover in the 1910s"
+  ],
+  "photos": [
+   "Hannover 1914",
+   "Hannover Kriegsfreiwillige 1914",
+   "Hannover 1915",
+   "Füsilier-Regiment 73"
+  ]
+ },
+ {
+  "id": 2,
+  "kind": "front",
+  "t": [
+   1914,
+   12
+  ],
+  "lat": 49.357,
+  "lng": 4.166,
+  "cats": [],
+  "photos": [
+   "Bazancourt 1914",
+   "Bazancourt 1915",
+   "Bazancourt 1917",
+   "Pont-Faverger 1915",
+   "Champagne 1915 tranchée"
+  ]
+ },
+ {
+  "id": 3,
+  "kind": "front",
+  "t": [
+   1915,
+   2
+  ],
+  "lat": 49.381,
+  "lng": 4.011,
+  "cats": [],
+  "photos": [
+   "Orainville 1915",
+   "Berry-au-Bac 1915",
+   "Reims 1915 tranchée",
+   "Champagne 1915 tranchées",
+   "Aisne 1915 tranchée"
+  ]
+ },
+ {
+  "id": 4,
+  "kind": "wound",
+  "t": [
+   1915,
+   4
+  ],
+  "lat": 49.066,
+  "lng": 5.594,
+  "cats": [
+   "Battle of Les Éparges"
+  ],
+  "photos": [
+   "Éparges 1915",
+   "Eparges 1915",
+   "Combres 1915",
+   "Hattonchâtel 1915",
+   "Éparges 1916"
+  ]
+ },
+ {
+  "id": 5,
+  "kind": "rear",
+  "t": [
+   1915,
+   5
+  ],
+  "lat": 49.3988,
+  "lng": 8.6724,
+  "cats": [],
+  "photos": [
+   "Heidelberg Lazarett 1915",
+   "Heidelberg 1915",
+   "Heidelberg 1914",
+   "Heidelberg 1916"
+  ]
+ },
+ {
+  "id": 6,
+  "kind": "rear",
+  "t": [
+   1915,
+   8
+  ],
+  "lat": 52.53,
+  "lng": 13.03,
+  "cats": [],
+  "photos": [
+   "Döberitz 1915",
+   "Döberitz 1916",
+   "Döberitz 1914",
+   "Döberitz 1917"
+  ]
+ },
+ {
+  "id": 7,
+  "kind": "front",
+  "t": [
+   1915,
+   12
+  ],
+  "lat": 50.205,
+  "lng": 2.716,
+  "cats": [],
+  "photos": [
+   "Douchy-lès-Ayette 1917",
+   "Ayette 1918",
+   "Adinfer 1917",
+   "Douchy 1916",
+   "Monchy-au-Bois 1917"
+  ]
+ },
+ {
+  "id": 8,
+  "kind": "front",
+  "t": [
+   1916,
+   3
+  ],
+  "lat": 50.177,
+  "lng": 2.655,
+  "cats": [
+   "World War I destruction in Monchy-au-Bois"
+  ],
+  "photos": [
+   "Monchy-au-Bois 1916",
+   "Monchy-au-Bois 1917",
+   "Gommecourt 1916",
+   "Hébuterne 1916"
+  ]
+ },
+ {
+  "id": 9,
+  "kind": "wound",
+  "t": [
+   1916,
+   8
+  ],
+  "lat": 49.999,
+  "lng": 2.825,
+  "cats": [
+   "Battle of Guillemont",
+   "World War I destruction in Guillemont",
+   "World War I destruction in Combles"
+  ],
+  "photos": [
+   "Guillemont 1916",
+   "Combles 1916",
+   "Ginchy 1916"
+  ]
+ },
+ {
+  "id": 10,
+  "kind": "front",
+  "t": [
+   1916,
+   11
+  ],
+  "lat": 50.008,
+  "lng": 2.92,
+  "cats": [],
+  "photos": [
+   "Sailly-Saillisel 1916",
+   "Saint-Pierre-Vaast 1916",
+   "Sailly-Saillisel 1917",
+   "Saint-Pierre-Vaast 1917",
+   "Somme November 1916 mud"
+  ]
+ },
+ {
+  "id": 11,
+  "kind": "front",
+  "t": [
+   1917,
+   4
+  ],
+  "lat": 50.366,
+  "lng": 2.885,
+  "cats": [
+   "Battle of Arras (1917)"
+  ],
+  "photos": [
+   "Fresnoy 1917",
+   "Fresnoy-en-Gohelle 1917",
+   "Arleux 1917",
+   "Hindenburg line 1917"
+  ]
+ },
+ {
+  "id": 12,
+  "kind": "front",
+  "t": [
+   1917,
+   7
+  ],
+  "lat": 50.912,
+  "lng": 2.918,
+  "cats": [
+   "Battle of Pilckem Ridge",
+   "Battle of Langemarck (1917)"
+  ],
+  "photos": [
+   "Langemarck 1917",
+   "Langemark 1917",
+   "Pilckem 1917"
+  ]
+ },
+ {
+  "id": 13,
+  "kind": "front",
+  "t": [
+   1917,
+   9
+  ],
+  "lat": 48.913,
+  "lng": 5.87,
+  "cats": [],
+  "photos": [
+   "Regniéville 1917",
+   "Regniéville 1918",
+   "Thiaucourt 1918",
+   "Saint-Mihiel 1918",
+   "Flirey 1915"
+  ]
+ },
+ {
+  "id": 14,
+  "kind": "front",
+  "t": [
+   1917,
+   10
+  ],
+  "lat": 50.889,
+  "lng": 3.005,
+  "cats": [
+   "Battle of Passchendaele"
+  ],
+  "photos": [
+   "Passchendaele 1917",
+   "Zonnebeke 1917",
+   "Passchendaele mud"
+  ]
+ },
+ {
+  "id": 15,
+  "kind": "wound",
+  "t": [
+   1917,
+   11
+  ],
+  "lat": 50.156,
+  "lng": 3.064,
+  "cats": [
+   "Battle of Cambrai (1917)"
+  ],
+  "photos": [
+   "Moeuvres 1917",
+   "Mœuvres 1917",
+   "Bourlon 1917",
+   "Cambrai 1917"
+  ]
+ },
+ {
+  "id": 16,
+  "kind": "front",
+  "t": [
+   1918,
+   1
+  ],
+  "lat": 50.25,
+  "lng": 2.85,
+  "cats": [],
+  "photos": [
+   "Wancourt 1917",
+   "Héninel 1917",
+   "Chérisy 1917",
+   "Cojeul 1917",
+   "Monchy-le-Preux 1917"
+  ]
+ },
+ {
+  "id": 17,
+  "kind": "wound",
+  "t": [
+   1918,
+   3
+  ],
+  "lat": 50.205,
+  "lng": 2.998,
+  "cats": [
+   "Operation Michael"
+  ],
+  "photos": [
+   "Cagnicourt 1918",
+   "Écoust 1918",
+   "Vaulx-Vraucourt 1918",
+   "Noreuil 1917",
+   "German spring offensive 1918"
+  ]
+ },
+ {
+  "id": 18,
+  "kind": "front",
+  "t": [
+   1918,
+   6
+  ],
+  "lat": 50.117,
+  "lng": 2.695,
+  "cats": [
+   "World War I destruction in Puisieux (Pas-de-Calais)",
+   "World War I destruction in Bucquoy"
+  ],
+  "photos": [
+   "Puisieux 1918",
+   "Bucquoy 1918",
+   "Bucquoy 1917",
+   "Puisieux 1917"
+  ]
+ },
+ {
+  "id": 19,
+  "kind": "wound",
+  "t": [
+   1918,
+   8
+  ],
+  "lat": 50.126,
+  "lng": 2.858,
+  "cats": [],
+  "photos": [
+   "Favreuil 1918",
+   "Bapaume 1918",
+   "Bapaume 1917",
+   "Second Battle of Bapaume"
+  ]
+ },
+ {
+  "id": 20,
+  "kind": "rear",
+  "t": [
+   1918,
+   9
+  ],
+  "lat": 52.376,
+  "lng": 9.74,
+  "cats": [],
+  "photos": [
+   "Ernst Jünger 1918",
+   "Ernst Jünger 1919",
+   "Ernst Jünger 1920",
+   "Pour le Mérite 1918"
+  ]
+ }
+]
